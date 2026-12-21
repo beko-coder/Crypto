@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.28);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.48);
+  }
+}
+
+.glass-panel {
+  @apply bg-white/85 dark:bg-obsidian-900/80 backdrop-blur-md border border-slate-200 dark:border-slate-800/90;
+}
+
+.surface-card {
+  @apply bg-white dark:bg-obsidian-900 border border-slate-200/90 dark:border-slate-800/80 rounded-lg;
+}
+
+.code-block {
+  @apply font-mono text-xs sm:text-sm bg-slate-950 text-slate-100 border border-slate-800 rounded-md p-3.5 overflow-x-auto;
+}
+
+.katex-display {
+  margin: 0.7rem 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2rem 0;
+}
