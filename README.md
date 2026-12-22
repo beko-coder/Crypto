@@ -1,6 +1,5 @@
 # CryptoFSA — Plateforme Interactive d’Apprentissage de la Cryptographie
 
-Plateforme universitaire interactive construite exclusivement à partir du cours **Cryptographie** du **Pr. A. Farchane** (FSA — Beni Mellal, 2026–2027, 272 diapositives).
 
 ## Installation et lancement local
 
